@@ -1,0 +1,95 @@
+.top-bar {
+    background-color: #bf1029;
+    color: white;
+    font-size: 0.9em;
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top-bar a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+.top-bar a:hover {
+    text-decoration: underline;
+}
+.top-bar input {
+    padding: 3px 5px;
+    border-radius: 3px;
+    border: none;
+}
+.top-bar button {
+    background-color: #f1c232;
+    border: none;
+    padding: 4px 8px;
+    margin-left: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+header {
+    background-color: #3f8f29;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    transition: box-shadow 0.3s ease;
+}
+header.scrolled {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+header .header-left img {
+    height: 50px;
+}
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.top-left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Instagram colors */
+.social-btn.instagram {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+/* Facebook colors */
+.social-btn.facebook {
+    background-color: #3b5998;
+}
+
+/* Book appointment button (using your secondary color) */
+.social-btn.book {
+    background-color: #bf1029;
+}
+
+/* Hover effects */
+.social-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}

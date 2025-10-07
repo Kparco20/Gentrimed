@@ -1,0 +1,256 @@
+
+    :root {
+        --primary: #3f8f29;
+        --secondary: #bf1029;
+        --accent: #f1c232;
+    }
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+    
+    nav a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .hero {
+        background: url('https://source.unsplash.com/1600x600/?hospital,building') no-repeat center center/cover;
+        color: white;
+        text-align: center;
+        padding: 100px 20px;
+    }
+    .hero h1 {
+        font-size: 3em;
+        margin: 0;
+        color: #bf1029;
+    }
+    .hero p {
+        font-size: 1.2em;
+        color: #000
+    }
+    .hero a {
+        display: inline-block;
+        margin-top: 15px;
+        background-color: var(--accent);
+        color: #000;
+        padding: 12px 25px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    section {
+        padding: 50px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .feature {
+        background: white;
+        flex: 1;
+        padding: 20px;
+        border-radius: 5px;
+        min-width: 250px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .updates {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    .update {
+        background: white;
+        border-radius: 5px;
+        overflow: hidden;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .update img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+    .update p {
+        padding: 15px;
+    }
+    .contact {
+        background-color: var(--secondary);
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+/* News Slider Container */
+#news-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px auto;
+    max-width: 1200px;
+}
+
+
+.latest-news {
+    flex: 2;
+    position: relative;
+}
+
+.news-slider {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.news-slider .slide {
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.news-slider .slide.active {
+    opacity: 1;
+    position: relative;
+}
+
+
+.news-slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    width: 100%;
+    color: white;
+    padding: 10px;
+}
+
+/* Other News */
+.other-news {
+    flex: 1;
+}
+
+.other-news h3 {
+    border-bottom: 2px solid #0077cc;
+    padding-bottom: 5px;
+}
+
+.news-item {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    background: #fff;
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.news-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.news-item h4 {
+    margin: 0;
+    font-size: 0.9em;
+    color: #0077cc;
+}
+
+.news-item p {
+    margin: 0;
+    font-size: 0.8em;
+    color: #555;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* space between elements */
+}
+
+.top-right input {
+    padding: 5px;
+}
+
+.top-right .search-btn {
+    padding: 6px 10px;
+    background: #3f8f29;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.top-right .admin-icon {
+    font-size: 18px;
+    color: #bf1029; /* red for admin */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.top-right .admin-icon:hover {
+    color: #a50d22; /* darker red */
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  width: 350px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content input {
+  width: 90%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.modal-content button {
+  background: #3f8f29;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.modal-content button:hover {
+  background: #2f6d20;
+}
+
+.close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
